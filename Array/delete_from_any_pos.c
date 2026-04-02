@@ -1,6 +1,7 @@
 #include <stdio.h>
 
-int main() {
+int main()
+{
 
     /*
     Algorithm: Delete from Any Position (Using pos only)
@@ -20,20 +21,22 @@ int main() {
 
     int arr[100] = {10, 20, 30, 40, 50};
     int n = 5;
-    int pos;
+    int pos=3;
 
     // Input position (1-based)
     printf("Enter position to delete (1 to %d): ", n);
     scanf("%d", &pos);
 
     // Check valid position
-    if (pos < 1 || pos > n) {
+    if (pos < 1 || pos > n)
+    {
         printf("Invalid position!");
         return 0;
     }
 
     // Shift elements to left
-    for(int i = pos - 1; i < n - 1; i++) {
+    for (int i = pos - 1; i < n - 1; i++)
+    {
         arr[i] = arr[i + 1];
     }
 
@@ -41,7 +44,8 @@ int main() {
 
     // Print updated array
     printf("Updated array: ");
-    for(int i = 0; i < n; i++) {
+    for (int i = 0; i < n; i++)
+    {
         printf("%d ", arr[i]);
     }
 

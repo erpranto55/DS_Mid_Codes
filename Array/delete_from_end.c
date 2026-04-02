@@ -11,9 +11,8 @@ int main()
             if (n <= 0)
                 print "Underflow"
                 Stop
-    Step 3: Delete last element → (no shifting needed)
-    Step 4: Decrease size → n = n - 1
-    Step 5: End
+    Step 3: Decrease size → n = n - 1
+    Step 4: End
     */
 
     int arr[100] = {10, 20, 30, 40, 50};

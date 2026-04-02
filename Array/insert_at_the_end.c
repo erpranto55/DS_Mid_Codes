@@ -15,7 +15,7 @@ int main()
     Step 6: End
     */
 
-    int arr[100] = {10, 20, 30, 40, 50};
+    int arr[5] = {10, 20, 30, 40, 50, 0};
     int n = 5;
     int value;
     int max_size = 100;

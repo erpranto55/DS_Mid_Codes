@@ -12,10 +12,11 @@ int main()
                 Repeat for j = 0 to n-2-i:
                     if arr[j] > arr[j+1]:
                         swap arr[j] and arr[j+1]
-    Step 4: End
+    Step 4: Printing sorted array
+    Step 5: End
     */
 
-    int arr[100] = {50, 20, 40, 10, 30};
+    int arr[100] = {50, 20, 40, 10};
     int n = 5;
     int temp;
 
@@ -26,6 +27,7 @@ int main()
         {
             if (arr[j] > arr[j + 1])
             {
+                // Swapping
                 temp = arr[j];
                 arr[j] = arr[j + 1];
                 arr[j + 1] = temp;
